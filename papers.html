@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Papers — Hemanth Reddy Gudla</title>
+<meta name="description" content="A curated gallery of research papers and references shaping an AI-Accelerated RISC-V SoC."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html" class="is-active">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room IV · The Reading Room</span>
+    <h1 class="arch-hero__title">A library of<br><em>borrowed shoulders</em>.</h1>
+    <p class="arch-hero__lede">
+      Every book on this shelf is a wall I have stood in front of. Some I understood the first
+      time; most I did not. A reading room is, in the end, a quiet place in which to fail
+      gracefully against good papers.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>Papers</p>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall I · A Note at the Entrance</span>
+    <div class="hall__inner">
+      <div class="poem">
+        <span class="poem__title">— at the threshold —</span>
+        <span>Do not read a paper.</span>
+        <span>Let the paper <em>read you</em>,</span>
+        <span>until the part of you that was <em>unfinished</em></span>
+        <span>stands, finally, at the margin</span>
+        <span>and asks its own quiet question.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall II · The Shelf</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Nine volumes, arranged by obsession.</p>
+      <h2 class="hall__title">Papers I am <em>reading slowly</em>.</h2>
+
+      <div class="papers">
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · I</div>
+              Design and Implementation of a RISC-V SoC with Custom DSP Accelerators for Edge Computing
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">SoC · DSP · Edge</p>
+            <p class="paper__title">RISC-V + Custom DSP</p>
+            <p class="paper__desc">A full-stack study of a RISC-V SoC extended with custom DSP blocks for energy-efficient edge inference.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · II</div>
+              Chiplet-Based RISC-V SoC with Modular AI Acceleration
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Chiplet &middot; AI SoC</p>
+            <p class="paper__title">Modular AI on Chiplets</p>
+            <p class="paper__desc">How chiplet decomposition changes both the economics and the architecture of AI-capable silicon.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · III</div>
+              AI Accelerator Fundamentals &mdash; From Dataflow to Dark Silicon
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">AI Hardware</p>
+            <p class="paper__title">Accelerator First Principles</p>
+            <p class="paper__desc">A survey of dataflow accelerators and what they teach about memory versus compute in AI silicon.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · IV</div>
+              PULP &mdash; Parallel Ultra-Low-Power Computing
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Open Silicon</p>
+            <p class="paper__title">PULP Platform</p>
+            <p class="paper__desc">The open-hardware ecosystem of ETH Zurich and Bologna &mdash; a careful map for building open compute.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · V</div>
+              Eyeriss &mdash; An Energy-Efficient Dataflow Architecture for CNNs
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Dataflow &middot; CNN</p>
+            <p class="paper__title">Eyeriss</p>
+            <p class="paper__desc">A foundational paper on row-stationary dataflow for energy-efficient convolutional inference.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · VI</div>
+              Critical-Path Analysis of Wallace and Dadda Multipliers
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Arithmetic</p>
+            <p class="paper__title">Wallace vs. Dadda</p>
+            <p class="paper__desc">A careful treatment of reduction-tree critical paths and where each scheme earns its keep.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · VII</div>
+              SKY130 PDK and the OpenLane Flow
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Open PDK</p>
+            <p class="paper__title">SKY130 &times; OpenLane</p>
+            <p class="paper__desc">Documentation and tutorials for the open flow I plan to tape out on.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · VIII</div>
+              Static Timing Analysis &mdash; Foundations &amp; Practice
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Timing</p>
+            <p class="paper__title">STA Foundations</p>
+            <p class="paper__desc">Setup / hold, slack, and the honest accounting of picoseconds in a real design.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper__cover">
+            <div class="paper__cover-text">
+              <div class="pnum">Volume · IX</div>
+              CMOS VLSI Design &mdash; Classic References
+            </div>
+          </div>
+          <div class="paper__body">
+            <p class="paper__tag">Physics &middot; CMOS</p>
+            <p class="paper__title">The CMOS Canon</p>
+            <p class="paper__desc">Weste &amp; Harris, Rabaey &mdash; and what they still teach us about drain-diffusion capacitance.</p>
+            <a class="paper__link" href="#">Read notes &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall III · The Mural</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          A library is not a heap of answers. It is a long, silent <em>conversation</em>
+          between people who never met, held in the stacks at twilight,
+          <strong>and you have been invited</strong>.
+        </p>
+        <p class="wall__byline">&mdash; a note at the shelf</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the reading room &middot; Room IV &middot; MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

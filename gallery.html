@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gallery — Hemanth Reddy Gudla</title>
+<meta name="description" content="Chip Gallery — silicon photography, die shots, PCB art, and the universe of compute."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html" class="is-active">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room V &middot; The Hall of Paintings</span>
+    <h1 class="arch-hero__title">Silicon, seen as<br><em>landscape, as prayer,<br>as weather</em>.</h1>
+    <p class="arch-hero__lede">
+      This gallery is not an archive; it is a chapel. The walls are hung with photographs
+      and studies the eye can rest on. Nothing here is explained. Everything here is
+      offered, like a small candle in a cool room.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>Gallery</p>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall I &middot; Silicon, up close</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Circuits as landscape.</p>
+      <h2 class="hall__title">A <em>cartography</em> of small metals.</h2>
+
+      <div class="gallery-wall">
+        <a class="painting painting--a" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1600&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>The Cartography of a Gate</h4><p>oil &middot; electrons &middot; 2026</p></div>
+        </a>
+        <a class="painting painting--b" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Die, in quiet repose</h4><p>silver halide &middot; 2026</p></div>
+        </a>
+        <a class="painting painting--c" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1631651363531-fce25ed5f6e0?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Trace, with Amber</h4><p>ink on vellum</p></div>
+        </a>
+        <a class="painting painting--d" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1620283085439-39620a1e21c4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Gold Leaf, and the Adder</h4><p>study &middot; mixed media</p></div>
+        </a>
+        <a class="painting painting--e" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1625314887424-9f190599bd56?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>A Green Meadow of Routing</h4><p>pigment on board</p></div>
+        </a>
+        <a class="painting painting--f" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Nodes, with a trembling</h4><p>graphite on black</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall II &middot; Between Rooms</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          A die shot is a <em>star chart</em>. A pipeline diagram is a <em>constellation</em>.
+          <strong>The difference is only the scale</strong> at which one is willing to look.
+        </p>
+        <p class="wall__byline">&mdash; between halls</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall III &middot; The Workbench</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Where the work actually lives.</p>
+      <h2 class="hall__title">The <em>quieter instruments</em>.</h2>
+
+      <div class="gallery-wall">
+        <a class="painting painting--a" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1601821326018-d9fd9ab3f4e8?auto=format&amp;fit=crop&amp;w=1600&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>System Board, with Dust</h4><p>2025</p></div>
+        </a>
+        <a class="painting painting--b" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1518544801976-3e188ea7ee5b?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Oscilloscope, at Prayer</h4><p>2025</p></div>
+        </a>
+        <a class="painting painting--c" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>The Soldering Iron</h4><p>as it warms</p></div>
+        </a>
+        <a class="painting painting--d" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1633265486064-086b219458ec?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Blue Glow, Core</h4><p>photograph</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall IV &middot; The Universe Behind</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Where I steal my metaphors.</p>
+      <h2 class="hall__title">The <em>grand fabric</em>.</h2>
+
+      <div class="gallery-wall">
+        <a class="painting painting--a" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&amp;fit=crop&amp;w=1600&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Milky Way, Horizon Low</h4><p>nocturne</p></div>
+        </a>
+        <a class="painting painting--b" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>A Dark Field</h4><p>long exposure</p></div>
+        </a>
+        <a class="painting painting--c" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=900&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Earth, from outside</h4><p>study</p></div>
+        </a>
+        <a class="painting painting--d" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>The Blue Marble</h4><p>oil on canvas</p></div>
+        </a>
+        <a class="painting painting--e" href="#">
+          <div class="painting__frame"><div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"></div></div>
+          <div class="painting__plaque"><h4>Spiral, with Attention</h4><p>nocturne</p></div>
+        </a>
+      </div>
+
+      <div class="poem" style="margin-top:3rem;">
+        <span class="poem__title">&mdash; leaving the gallery &mdash;</span>
+        <span>Every diagram in digital design &mdash;</span>
+        <span>a pipeline, a reduction tree, a crossbar &mdash;</span>
+        <span>is, in the end, a <em>cosmology</em> in miniature.</span>
+        <span>That is not a flourish.</span>
+        <span>That is <em>the honest reason</em></span>
+        <span>this site has stars behind everything.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the hall of paintings &middot; Room V &middot; MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

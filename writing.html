@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Writing — Hemanth Reddy Gudla</title>
+<meta name="description" content="Essays and notes from the edge of compute — propagation delay, open silicon, and first principles."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html" class="is-active">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room VI &middot; The Writing Desk</span>
+    <h1 class="arch-hero__title">Notes from the<br>edge of <em>compute</em>.</h1>
+    <p class="arch-hero__lede">
+      Essays written the way a mason sets a stone &mdash; one syllable at a time, and only when
+      the stone is ready. Nothing here is finished; everything is being listened to. A piece
+      arrives when it is true, and not before.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>Writing</p>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall I &middot; The Desk</span>
+    <div class="hall__inner">
+      <div class="poem">
+        <span class="poem__title">&mdash; above the desk &mdash;</span>
+        <span>There is a kind of attention</span>
+        <span>you can only give a <em>single sentence</em>.</span>
+        <span>You must sit with it as with a stranger,</span>
+        <span>until <em>the stranger begins to speak</em>,</span>
+        <span>and what is said has the shape of the room.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall II &middot; Manuscripts &middot; Forthcoming</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Five walks I have not quite finished.</p>
+      <h2 class="hall__title">Essays, <em>still wet</em>.</h2>
+
+      <div class="manuscripts">
+        <a class="manuscripts__row" href="#">
+          <span class="manuscripts__date">Forthcoming</span>
+          <div>
+            <span class="manuscripts__title">How I think about propagation delay</span>
+            <p class="manuscripts__body">From RC at the transistor to the critical path of a synthesised netlist &mdash; one mental model, end to end, told as a single breath.</p>
+          </div>
+          <span class="manuscripts__arrow">Read &mdash;&rarr;</span>
+        </a>
+        <a class="manuscripts__row" href="#">
+          <span class="manuscripts__date">Forthcoming</span>
+          <div>
+            <span class="manuscripts__title">Optimising a Wallace Tree, honestly</span>
+            <p class="manuscripts__body">Step-by-step notes on CSA reduction, where the critical path actually lives, and what I would do differently if I had to set the stones again.</p>
+          </div>
+          <span class="manuscripts__arrow">Read &mdash;&rarr;</span>
+        </a>
+        <a class="manuscripts__row" href="#">
+          <span class="manuscripts__date">Forthcoming</span>
+          <div>
+            <span class="manuscripts__title">Why I am betting on RISC-V and open silicon</span>
+            <p class="manuscripts__body">Open ISAs and open EDA are the most consequential shift in chip design since the fabless model. A quiet argument, held to the light.</p>
+          </div>
+          <span class="manuscripts__arrow">Read &mdash;&rarr;</span>
+        </a>
+        <a class="manuscripts__row" href="#">
+          <span class="manuscripts__date">Forthcoming</span>
+          <div>
+            <span class="manuscripts__title">Drain-diffusion capacitance, explained slowly</span>
+            <p class="manuscripts__body">A first-principles walk through why every output node charges a small reservoir, and why that reservoir quietly costs picoseconds.</p>
+          </div>
+          <span class="manuscripts__arrow">Read &mdash;&rarr;</span>
+        </a>
+        <a class="manuscripts__row" href="#">
+          <span class="manuscripts__date">Forthcoming</span>
+          <div>
+            <span class="manuscripts__title">What a chiplet really changes</span>
+            <p class="manuscripts__body">Chiplets are not just smaller dies &mdash; they are a <em>new economy of silicon</em>. A careful look at what that means for AI hardware.</p>
+          </div>
+          <span class="manuscripts__arrow">Read &mdash;&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall III &middot; A Mural for the Desk</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          To write about a <em>circuit</em> is to learn, slowly, that one has been writing about
+          <strong>light and patience</strong> the whole time &mdash; and that the machine, if we are
+          kind to it, will one day write something quiet back.
+        </p>
+        <p class="wall__byline">&mdash; from the notebooks</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the writing desk &middot; Room VI &middot; MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

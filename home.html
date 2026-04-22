@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Home — Hemanth Reddy Gudla</title>
+<meta name="description" content="The home of an engineer's academic notebook on silicon, systems, and the quiet physics of compute."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html" class="is-active">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<!-- Full-bleed cover hero, davidwhyte-style -->
+<section class="cover">
+  <div class="cover__bg" aria-hidden="true"></div>
+  <div class="cover__veil" aria-hidden="true"></div>
+  <div class="cover__inner">
+    <p class="cover__kicker"><em>A Museum of Silicon</em></p>
+    <h1 class="cover__title">
+      Every chip is a cathedral<br>
+      the universe forgot<br>
+      it was building
+    </h1>
+  </div>
+  <a href="#atrium" class="cover__explore">
+    <span>Enter the atrium</span>
+    <span class="cover__explore-line"></span>
+  </a>
+</section>
+
+<main id="atrium">
+
+  <!-- ───── HALL I · ATRIUM ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall I · The Atrium</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">You have stepped inside.</p>
+      <h2 class="hall__title">
+        What if a chip<br>
+        were read the way<br>
+        <em>a poem is read?</em>
+      </h2>
+      <p class="hall__lede">
+        Slowly. Out loud. Twice.
+        Once for the architecture — the colonnade of gates, the stepped corridors of pipelines,
+        the vaulted ceiling of the memory hierarchy. And once for the silence between them,
+        where the signal is actually allowed to arrive.
+      </p>
+
+      <div class="poem">
+        <span class="poem__title">— an opening verse —</span>
+        <span>I have been trying, for some time now,</span>
+        <span>to paint a wall with <em>electrons</em>.</span>
+        <span>Each brushstroke a gate;</span>
+        <span>each colour a clock.</span>
+        <span>Each silence between the brushes,</span>
+        <span><em>a pipeline register</em> — holding the light.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HALL II · THE LONG CORRIDOR ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall II · The Long Corridor</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Eight doors off one long corridor.</p>
+      <h2 class="hall__title">Rooms of the <em>house</em>.</h2>
+      <p class="hall__lede">
+        Each door opens onto a different way of looking at the same obsession —
+        some rooms for blueprints, some for reading, some lit only for the pleasure
+        of standing quietly in front of a die photograph.
+      </p>
+    </div>
+
+    <div class="colonnade">
+      <a class="colonnade__room" href="about.html">
+        <div class="colonnade__num">Room I</div>
+        <h3>A Portrait<br>of the Architect</h3>
+        <p>A short biography told like a fresco — small frames, plain pigments, no gilding.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+      <a class="colonnade__room" href="journey.html">
+        <div class="colonnade__num">Room II</div>
+        <h3>Blueprints,<br>RTL to GDSII</h3>
+        <p>Five rooms inside one room — the long walk from schematic to silicon, told as it happens.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+      <a class="colonnade__room" href="research.html">
+        <div class="colonnade__num">Room III</div>
+        <h3>The<br>Workshop</h3>
+        <p>Tools on the bench, drafts on the wall — arithmetic units, pipelines, accelerators.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+      <a class="colonnade__room" href="papers.html">
+        <div class="colonnade__num">Room IV</div>
+        <h3>The Reading<br>Room</h3>
+        <p>A library of shoulders I am trying to stand on — papers, pre-prints, and marginalia.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+      <a class="colonnade__room" href="gallery.html">
+        <div class="colonnade__num">Room V</div>
+        <h3>The Hall<br>of Paintings</h3>
+        <p>Die shots, macro photography, architectural artwork — silicon as oil on canvas.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+      <a class="colonnade__room" href="writing.html">
+        <div class="colonnade__num">Room VI</div>
+        <h3>The Writing<br>Desk</h3>
+        <p>Essays composed slowly, the way a mason sets a stone — one syllable at a time.</p>
+        <span class="colonnade__enter">Enter</span>
+      </a>
+    </div>
+
+    <p class="colophon">a long corridor · six rooms · one obsession</p>
+  </section>
+
+  <!-- ───── HALL III · THE WALL ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall III · The Wall</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          I have begun to think of <em>silicon</em> the way a fresco-painter thinks of plaster —
+          you must build the wall before the painting; the painting is the wall,
+          <strong>set hard around a moment of light</strong>.
+          What we call a circuit is only the stillness inside that wall,
+          waiting to be read.
+        </p>
+        <p class="wall__byline">— from the notebooks · MMXXVI</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HALL IV · THE GALLERY WALL ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall IV · The Gallery Wall</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Paintings in brass frames.</p>
+      <h2 class="hall__title">An <em>exhibition</em> of small quiet things.</h2>
+      <p class="hall__lede">
+        These are not illustrations. They are fragments the eye can rest on —
+        hung at the height of the heart, because that is where the work is actually done.
+      </p>
+
+      <div class="gallery-wall">
+        <a class="painting painting--a" href="gallery.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>The Cartography of a Gate</h4>
+            <p>oil · electrons · 2026</p>
+          </div>
+        </a>
+        <a class="painting painting--b" href="journey.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=900&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>Die, in quiet repose</h4>
+            <p>silver halide · 2026</p>
+          </div>
+        </a>
+        <a class="painting painting--c" href="research.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1620283085439-39620a1e21c4?auto=format&fit=crop&w=900&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>Gold Leaf, and the Adder</h4>
+            <p>study · ink on paper</p>
+          </div>
+        </a>
+        <a class="painting painting--d" href="gallery.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>The Long View</h4>
+            <p>nocturne · photograph</p>
+          </div>
+        </a>
+        <a class="painting painting--e" href="papers.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?auto=format&fit=crop&w=900&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>Nodes, with a trembling</h4>
+            <p>graphite on black</p>
+          </div>
+        </a>
+        <a class="painting painting--f" href="writing.html">
+          <div class="painting__frame">
+            <div class="painting__img" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85')"></div>
+          </div>
+          <div class="painting__plaque">
+            <h4>A Field, Under Compute</h4>
+            <p>mixed media · 2026</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HALL V · THE ARCHITECT'S DESK ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall V · The Architect's Desk</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">A handwritten page, left open for you.</p>
+      <h2 class="hall__title">Manifesto, <em>for a quieter compute</em>.</h2>
+
+      <div class="manifesto">
+        <p>
+          I do not want to build fast chips. I want to build chips that are
+          <em>true</em> — chips that say what they mean, and mean what the physics allows.
+          An honest adder. A pipeline with no secrets. A memory hierarchy that keeps
+          only what it promised to keep.
+        </p>
+        <p>
+          I believe an architecture is a piece of <em>civic writing</em>. It tells
+          the next person who reads it what you thought mattered: whether you loved
+          power or loved latency, whether you built for a benchmark or for a human
+          waiting on the other side of the wire. I am trying to learn to write in
+          that register — plainly, beautifully, and without ornament.
+        </p>
+        <p>
+          The work I want to do is open, and slow, and in public. If it is any
+          good at all, it will be because it was made the way a wall is made —
+          one honest stone at a time, by hand, and in the light.
+        </p>
+        <p class="manifesto__sig">Hemanth Reddy</p>
+        <p class="manifesto__date">Andhra Pradesh · MMXXVI</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── HALL VI · THE CLOISTER ───── -->
+  <section class="hall">
+    <span class="hall__plaque">Hall VI · The Cloister</span>
+    <div class="hall__inner">
+      <div class="poem">
+        <span class="poem__title">— a closing verse —</span>
+        <span>Somewhere between the <em>transistor</em></span>
+        <span>and the star it was cut from,</span>
+        <span>a small hand is drawing —</span>
+        <span>and the wall, very quietly,</span>
+        <span>is <em>beginning to listen</em>.</span>
+      </div>
+
+      <a class="doorway" href="journey.html">
+        Walk the long corridor
+        <span class="doorway__label">Begin the journey</span>
+      </a>
+      <p class="colophon">est. MMXXVI · built by hand · beneath a small sky of stars</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

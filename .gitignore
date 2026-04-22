@@ -1,0 +1,5 @@
+_update_nav.py
+_rewrite_mains.py
+.DS_Store
+node_modules/
+.vscode/

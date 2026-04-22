@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About — Hemanth Reddy Gudla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html" class="is-active">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room I · A Portrait of the Architect</span>
+    <h1 class="arch-hero__title">A young architect,<br>learning the <em>language<br>of walls</em>.</h1>
+    <p class="arch-hero__lede">
+      I am trying to become the kind of engineer who thinks of a chip the way a mason thinks of a
+      cathedral — that every gate is a carried stone, every pipeline a vault, and the silence
+      between them the reason any of it stands at all.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>About</p>
+  </section>
+
+  <!-- Atelier : portrait + biography -->
+  <section class="hall">
+    <span class="hall__plaque">Hall I · The Atelier</span>
+    <div class="hall__inner">
+      <div class="atelier">
+        <figure class="atelier__portrait">
+          <img src="assets/portrait.jpg" alt="Hemanth Reddy Gudla">
+          <figcaption class="atelier__plate">Hemanth Reddy Gudla — self-portrait, 2025</figcaption>
+        </figure>
+        <div class="atelier__text">
+          <h3>Who stands at the desk.</h3>
+          <p>
+            My name is <strong>Hemanth Reddy Gudla</strong>. I am a student of digital design
+            and VLSI — a B.Tech in Electronics and Communication Engineering, in Andhra Pradesh — and
+            every morning I sit down to work as if I were mixing paint.
+          </p>
+          <p>
+            The ambition is plain: to design <strong>high-performance, energy-efficient AI accelerators</strong>
+            in the open-silicon ecosystem, from the RISC-V ISA through the SKY130 PDK. I study each
+            IP brick as a world of its own — multipliers, adders, pipelines, memory — and I try to
+            understand, honestly, why every picosecond costs exactly what it does.
+          </p>
+          <p>
+            I also build real hardware. I have designed and brought up a custom PCB around the
+            <strong>ESP32-S3-FN8</strong>, with working UART and SWD interfaces. A good architect
+            should know the smell of a hot board.
+          </p>
+          <ul>
+            <li>SystemVerilog</li><li>RISC-V</li><li>Wallace · CSA</li><li>Critical Path</li>
+            <li>CMOS</li><li>OpenLane · SKY130</li><li>ESP32-S3</li><li>AI Accelerators</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mural -->
+  <section class="hall">
+    <span class="hall__plaque">Hall II · The Mural</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          I do not want to be <em>fast</em>. I want to be <strong>honest</strong>.
+          A true adder is more beautiful than a quick one. A pipeline that keeps its promises
+          is worth a thousand that almost do. I would rather a chip <em>whisper the truth</em>
+          than shout an approximation.
+        </p>
+        <p class="wall__byline">— a fresco, in progress</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education as a triptych -->
+  <section class="hall">
+    <span class="hall__plaque">Hall III · A Short Transcript</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">How the hand was trained.</p>
+      <h2 class="hall__title">Education, <em>plainly put</em>.</h2>
+
+      <div class="chamber">
+        <h3>Bachelor of Technology — Electronics &amp; Communication</h3>
+        <p><em>2021 – Present · Andhra Pradesh, India</em></p>
+        <p>
+          Digital design, VLSI, and embedded systems — with special attention to Digital
+          Electronics, CMOS VLSI, Microprocessors, and Computer Architecture. The circuits
+          are where I learn to listen.
+        </p>
+        <h3>Intermediate — Mathematics · Physics · Chemistry</h3>
+        <p><em>2019 – 2021</em></p>
+        <p>
+          The foundation that keeps circuit theory honest. Calculus is simply the grammar
+          with which a capacitor speaks.
+        </p>
+      </div>
+
+      <div class="btns mt-4" style="justify-content:center;display:flex;">
+        <a class="btn" href="journey.html">Walk the long corridor →</a>
+        <a class="btn btn--ghost" href="contact.html">Write to me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature -->
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the architect · Room I · MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

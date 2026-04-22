@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemanth Reddy Gudla</title>
+  <meta name="description" content="Hemanth Reddy Gudla — an engineer's academic notebook on silicon, systems, and the quiet physics of compute." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Allison&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="entry-page">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <main class="entry">
+    <p class="entry__mark">H · R · G · MMXXVI</p>
+
+    <!-- Handwritten signature that draws itself, like davidwhyte.com -->
+    <div class="sig-stage" aria-label="Hemanth Reddy">
+      <svg class="sig" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Stroke layer draws in -->
+        <text class="sig-text sig-stroke" x="50%" y="58%"
+              dominant-baseline="middle" text-anchor="middle">
+          Hemanth Reddy
+        </text>
+        <!-- Fill layer fades in after the stroke finishes -->
+        <text class="sig-text sig-fill" x="50%" y="58%"
+              dominant-baseline="middle" text-anchor="middle">
+          Hemanth Reddy
+        </text>
+        <!-- Flourish underline -->
+        <path class="sig-flourish"
+              d="M 210 215 C 320 198 470 232 590 208 S 720 196 742 214" />
+      </svg>
+    </div>
+
+    <p class="entry__quote">
+      The ultimate touchstone of an engineer is not the circuit, neither the chip
+      nor the self: the ultimate touchstone is attention — the privilege of having
+      watched electrons run through silicon and, for a brief span, understood what
+      they were saying.
+    </p>
+
+    <a class="entry__enter" href="home.html">
+      <span>Enter</span>
+      <span class="arrow">→</span>
+    </a>
+  </main>
+
+  <p class="entry__foot">Silicon · Systems · Universe</p>
+
+  <script src="js/stars.js"></script>
+</body>
+</html>

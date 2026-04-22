@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Research — Hemanth Reddy Gudla</title>
+<meta name="description" content="Active research threads: arithmetic units, RISC-V cores, AI accelerators, and timing analysis."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="research.html" class="is-active">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room III · The Workshop</span>
+    <h1 class="arch-hero__title">Tools on the bench,<br>drafts <em>pinned to<br>the wall</em>.</h1>
+    <p class="arch-hero__lede">
+      A workshop is the only place an architect is truly honest. Here are the unfinished panels —
+      the problems I am currently painting, in small careful strokes, and in the order the wood
+      of the bench has given me.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>Research</p>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall I · A Note Above the Bench</span>
+    <div class="hall__inner">
+      <div class="poem">
+        <span class="poem__title">— pinned to the beam —</span>
+        <span>Every good question is a <em>small door</em>.</span>
+        <span>Every good answer is a room</span>
+        <span>you had not noticed you were already in.</span>
+        <span>The work, then, is to <em>walk more slowly</em>.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall II · The Drafts</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Six panels, each still wet at the edges.</p>
+      <h2 class="hall__title">Studies from the <em>bench</em>.</h2>
+
+      <ol class="etching">
+        <li class="etching__item">
+          <p class="etching__stage">2025 · open</p>
+          <h3 class="etching__title">Pipelined Wallace-Tree Multiplier for a RISC-V MAC Unit</h3>
+          <p class="etching__body">
+            A study of partial-product reduction trees and where their critical paths actually
+            live, benchmarked against Ripple-Carry and Dadda variants. The goal is a multiplier
+            quiet enough to sit inside a tightly-coupled RISC-V accelerator without disturbing the clock.
+          </p>
+          <ul>
+            <li>Digital arithmetic — Wallace, Dadda, Carry-Save</li>
+            <li>Timing reasoned from first principles, not borrowed from a toolchain</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">2025 · open</p>
+          <h3 class="etching__title">RV32I Pipeline with Forwarding &amp; Hazard Detection</h3>
+          <p class="etching__body">
+            A five-stage in-order RISC-V core with the full forwarding network, written in
+            SystemVerilog and verified piece by piece — as if each pipeline register were a brick
+            being set, slowly, into a wall.
+          </p>
+          <ul>
+            <li>Pipeline · forwarding paths · hazard resolution</li>
+            <li>Path to synthesis on SKY130 via OpenLane</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">2025 · open</p>
+          <h3 class="etching__title">Custom DSP Accelerator for Edge Inference</h3>
+          <p class="etching__body">
+            Exploring custom RISC-V instructions that bind directly to MAC arrays and scratchpad
+            memory — looking for the smallest possible ISA extension that still makes the
+            energy-per-inference honest.
+          </p>
+          <ul>
+            <li>AI hardware · ISA extensions</li>
+            <li>Quantised arithmetic, scratchpad memory</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">2025 · sketch</p>
+          <h3 class="etching__title">Chiplet-Based RISC-V SoC with Modular AI Acceleration</h3>
+          <p class="etching__body">
+            An architectural study of how the core, the accelerator, memory, and I/O might be
+            composed — small, separable buildings joined by an interconnect that knows its own name.
+          </p>
+          <ul>
+            <li>Chiplet composition, inter-chiplet interconnect</li>
+            <li>SoC-level modelling, performance estimation</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">2024 · finished</p>
+          <h3 class="etching__title">Fast Adder Family — a Comparative Timing Study</h3>
+          <p class="etching__body">
+            Ripple-Carry, Carry-Lookahead, and Kogge-Stone adders implemented in Verilog
+            and profiled for propagation delay, area, and power across 8, 16, 32, and 64-bit widths —
+            the kind of work that quietly reshapes the way one reads every multiplier afterwards.
+          </p>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">2023 · finished</p>
+          <h3 class="etching__title">ESP32-S3 Custom PCB Platform, with UART &amp; SWD</h3>
+          <p class="etching__body">
+            A custom PCB designed, fabricated, and brought up around the ESP32-S3-FN8 —
+            with UART and SWD validated under real operating conditions. A first lesson in
+            what it feels like to hold a theory in one&apos;s own two hands.
+          </p>
+        </li>
+      </ol>
+
+      <div class="btns mt-4" style="justify-content:center;display:flex;">
+        <a class="btn" href="papers.html">To the Reading Room →</a>
+        <a class="btn btn--ghost" href="contact.html">Collaborate</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the workshop · Room III · MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

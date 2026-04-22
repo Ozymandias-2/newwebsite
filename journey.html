@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Journey — Hemanth Reddy Gudla</title>
+<meta name="description" content="An AI-Accelerated RISC-V SoC, RTL to GDSII. A five-stage engineering voyage."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!-- Announcement strip -->
+<div class="announce" id="announce">
+  <p><em>Silicon · Systems · Universe</em> — an engineer's notebook, written in public</p>
+  <button class="announce__close" aria-label="Dismiss" onclick="document.getElementById('announce').remove()">×</button>
+</div>
+
+<header class="nav nav--over nav--solid">
+  <a href="home.html" class="nav__brand nav__brand--name">Hemanth Reddy</a>
+  <nav class="nav__links">
+    <a href="home.html">Home</a>
+    <a href="journey.html" class="is-active">Journey</a>
+    <a href="research.html">Research</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="writing.html">Writing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <a href="contact.html" class="nav__cta">Contact</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main class="page" id="top">
+
+  <section class="arch-hero">
+    <span class="arch-hero__plate">Room II · Blueprints, RTL to GDSII</span>
+    <h1 class="arch-hero__title">A long corridor,<br>walked one <em>stone<br>at a time</em>.</h1>
+    <p class="arch-hero__lede">
+      This is the journey of an AI-accelerated RISC-V SoC, taken in the manner of a cathedral-build:
+      slowly, in public, with the scaffolding showing, and never in a hurry to finish what must be done well.
+    </p>
+    <p class="arch-hero__crumb"><a href="home.html">Home</a><span class="sep">/</span>Journey</p>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall I · An Opening Verse</span>
+    <div class="hall__inner">
+      <div class="poem">
+        <span class="poem__title">— on setting out —</span>
+        <span>A chip begins the way a fresco begins:</span>
+        <span>with a wall, and a <em>breath</em>, and a little plaster.</span>
+        <span>Do not hurry.</span>
+        <span>The pigment must be <em>ready to listen</em></span>
+        <span>before the light will ever arrive.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall II · Five Stages of the Work</span>
+    <div class="hall__inner">
+      <p class="hall__eyebrow">Each stage is a discipline, not a milestone.</p>
+      <h2 class="hall__title">The <em>five rooms</em> of one long corridor.</h2>
+
+      <ol class="etching">
+        <li class="etching__item">
+          <p class="etching__stage">Stage One · In progress</p>
+          <h3 class="etching__title">The Foundation — Core IP Bricks</h3>
+          <p class="etching__body">
+            Small modules, studied carefully. The long apprenticeship in arithmetic,
+            where every partial product has to earn its place on the tree.
+          </p>
+          <ul>
+            <li>Pipelined Dadda / Wallace-Tree multipliers with Carry-Save reduction</li>
+            <li>The fast-adder family: Ripple-Carry, CLA, Kogge-Stone — profiled across bit-widths</li>
+            <li>Critical-path analysis and gate-level timing, reasoned from first principles</li>
+            <li>Synthesisable SystemVerilog, verified in simulation, inspected in GTKWave</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">Stage Two · Next</p>
+          <h3 class="etching__title">The Core — RV32I Pipelined CPU</h3>
+          <p class="etching__body">
+            A single-cycle RISC-V core first, then pipelined — fetch, decode, execute, memory,
+            writeback — with honest forwarding and hazard-resolution logic.
+          </p>
+          <ul>
+            <li>Five-stage in-order pipeline, full forwarding paths</li>
+            <li>Data and control hazard resolution, cleanly documented</li>
+            <li>Directed and constrained-random testbenches</li>
+            <li>Path toward synthesis on the SKY130 PDK via OpenLane</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">Stage Three</p>
+          <h3 class="etching__title">The Accelerator — Custom DSP for Edge AI</h3>
+          <p class="etching__body">
+            A tightly-coupled accelerator, bound to the core through a small, deliberate set
+            of custom instructions. Every MAC must be justified; no datapath carried for decoration.
+          </p>
+          <ul>
+            <li>Custom RISC-V instructions mapped to accelerator datapaths</li>
+            <li>MAC arrays, on-chip scratchpad, and quantised arithmetic</li>
+            <li>Micro-benchmarks against software baselines on the core</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">Stage Four</p>
+          <h3 class="etching__title">The Chiplet — Modular AI SoC</h3>
+          <p class="etching__body">
+            A chiplet-based architecture — a composition of small, honest buildings — the core
+            and the accelerator joined by a well-spoken interconnect.
+          </p>
+          <ul>
+            <li>Inter-chiplet interconnect study</li>
+            <li>Memory hierarchy and cache-coherency sketches</li>
+            <li>System-level verification and performance modelling</li>
+          </ul>
+        </li>
+
+        <li class="etching__item">
+          <p class="etching__stage">Stage Five · The horizon</p>
+          <h3 class="etching__title">The Flow — RTL to GDSII</h3>
+          <p class="etching__body">
+            Synthesis, floorplanning, placement, routing, sign-off. The goal is not a shuttle
+            submission; the goal is tapeout-quality silicon one can be quietly proud of.
+          </p>
+          <ul>
+            <li>OpenLane flow on the SkyWater SKY130 PDK</li>
+            <li>Timing closure, DRC, LVS</li>
+            <li>GDSII for an open shuttle — and a photograph of the die to hang on the wall</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="hall">
+    <span class="hall__plaque">Hall III · The Mural</span>
+    <div class="hall__inner">
+      <div class="wall">
+        <p class="wall__mural">
+          The long work teaches patience the way a wall teaches plaster:
+          <em>slowly</em>, and in the right light.
+          A chip is not a product; it is a <strong>season of attention</strong>,
+          bound into a few square millimetres of stone.
+        </p>
+        <p class="wall__byline">— from the notebooks</p>
+      </div>
+
+      <div class="btns mt-4" style="justify-content:center;display:flex;">
+        <a class="btn" href="research.html">The Workshop →</a>
+        <a class="btn btn--ghost" href="papers.html">The Reading Room</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-sig" aria-hidden="true">
+    <span class="page-sig__mark">Hemanth Reddy</span>
+    <span class="page-sig__meta">the long corridor · Room II · MMXXVI</span>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__sig"><em>Hemanth Reddy</em> <span class="gold">Gudla</span></p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="home.html">Home</a>
+    <a href="journey.html">Journey</a>
+    <a href="papers.html">Papers</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+<div class="footer__bottom">
+  © <span id="year"></span> · Andhra Pradesh · Built quietly, beneath a small sky of stars.
+</div>
+
+<script src="js/stars.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
